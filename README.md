@@ -1,6 +1,6 @@
 # SoloHost
 
-A minimal macOS host for one Audio Unit plugin, such as Helix Stadium Native.
+A completely vibe-coded minimal macOS host for a single Audio Unit plugin, such as Helix Stadium Native.
 It opens straight into the plugin's own window. Audio settings stay hidden until you ask for them.
 
 ## Build

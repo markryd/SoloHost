@@ -64,3 +64,7 @@ The version number comes from `CFBundleShortVersionString` in `Resources/Info.pl
 - If the input and output are different devices, the app combines them into a private aggregate device, so one clock drives both.
 - If the input meter moves but you hear nothing, check that the output device and channels match where your headphones or speakers are connected.
 - If the input meter stays silent, check **System Settings > Privacy & Security > Microphone** and make sure SoloHost is turned on. Then quit and reopen SoloHost.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
